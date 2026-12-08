@@ -1,0 +1,8 @@
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.57.5
+diffusers==0.35.0
+sentencepiece
+packaging
+numpy<2
+pillow
